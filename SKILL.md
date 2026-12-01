@@ -21,7 +21,7 @@ Make people understand. One judgment first: where does this listener stand on th
 | Any explanation, report, summary, answer or copy a person must understand: place the listener, then shape it | [flow](references/flow.md) |
 | The four footings and what a good explanation looks like at each | [footings](references/footings.md) |
 | Record an observation from use, distil it, or turn it into steps | [update loop](references/update-loop.md) |
-| A short illustration of one subject across the four footings | [examples/case-index.md](examples/case-index.md) |
+| Real cases of a misjudged footing, collected from use (empty until a failure repeats) | [examples/case-index.md](examples/case-index.md) |
 
 ## Always-on
 

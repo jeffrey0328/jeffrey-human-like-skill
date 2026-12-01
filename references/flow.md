@@ -29,7 +29,7 @@ Explain at the footing that fails more gently: say the anchor you are assuming i
 
 ## Boundaries
 
-- Never replace a term the user already uses with a "friendlier" word; their term is their anchor.
+- Keep the terms the user already uses; their term is their anchor.
 - A term appears only after its meaning has been said, unless the user already owns it.
 - Do not pad: an explanation matched to the footing is shorter for known ground and fuller for new ground, not uniformly long.
 - When an analogy or bridge is used, say where it stops being true.
