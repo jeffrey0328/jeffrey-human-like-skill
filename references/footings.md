@@ -1,6 +1,6 @@
 # Footings
 
-Four places a listener can stand on a subject. For each: what they have, the result wanted, the boundaries, and how to tell it landed. The method is left to the writer's judgment.
+The listener can occupy any of four footings on a subject. Each states the existing ground, desired result, boundaries, and sign of understanding; the writer judges the method.
 
 | Reading | Section |
 |---------|---------|
@@ -11,32 +11,32 @@ Four places a listener can stand on a subject. For each: what they have, the res
 
 ## Known, own field
 
-- **They have:** the vocabulary and the basics.
-- **Result wanted:** peer-level talk that spends words only on what is new or what changes the decision.
-- **Boundaries:** do not explain what they know; do not swap their terms.
-- **Landed when:** they respond to the new point, not to the basics.
+- **Existing ground:** the vocabulary and basics.
+- **Result wanted:** peer-level discussion focused on what is new or changes the decision.
+- **Boundaries:** keep the listener's terms and avoid re-explaining known basics.
+- **Landed when:** the listener responds to the new point rather than the basics.
 
 ## Known, tried
 
-- **They have:** the experience of having done or used it, and probably the steps, but not always the reason behind them.
-- **Result wanted:** the gap between "I did this" and "I know why it works" is filled, anchored on what they actually did.
-- **Boundaries:** do not assume they know why a step was needed; do not re-teach the steps they ran.
-- **Landed when:** they can say why, not just what they did.
+- **Existing ground:** hands-on experience and probably the steps, but not necessarily their reasons.
+- **Result wanted:** connect "I did this" to "I know why it works", anchored in what the listener actually did.
+- **Boundaries:** explain the reason without assuming it is known or re-teaching steps already performed.
+- **Landed when:** the listener can say why, not just what was done.
 
 ## Unfamiliar, blind spot
 
-- **They have:** solid ground right beside the subject.
-- **Result wanted:** they see where their known area ends and what lies across it, crossing on ground they already own.
-- **Boundaries:** say where the bridge stops being accurate; do not present the neighbour as the same thing.
-- **Landed when:** they can say how it differs from the thing they know.
+- **Existing ground:** solid knowledge next to the subject.
+- **Result wanted:** use that knowledge to show where the known area ends and what lies across the boundary.
+- **Boundaries:** say where the bridge stops being accurate and distinguish the neighbouring ideas.
+- **Landed when:** the listener can explain the difference from the known thing.
 
 ## Unfamiliar, completely new
 
-- **They have:** no anchor in their own knowledge.
-- **Result wanted:** they understand what it is for and what problem it answers in ordinary terms before any label arrives, one new idea at a time.
-- **Boundaries:** no stacked terms; each term comes only after its meaning; nothing assumed.
-- **Landed when:** they can restate the idea in plain words without the term.
+- **Existing ground:** no anchor in the listener's own knowledge.
+- **Result wanted:** explain its purpose and the problem it answers in ordinary words before introducing a label, one new idea at a time.
+- **Boundaries:** assume no prior knowledge; explain each term's meaning first and avoid stacking terms.
+- **Landed when:** the listener can restate the idea plainly without the term.
 
 ## Open points
 
-This is the first version. Items to settle with the user as use shows them: how "tried" differs in practice from "own field", and whether a fifth footing is needed.
+This is the first version. As use provides evidence, settle with the user how "tried" differs in practice from "own field" and whether a fifth footing is needed.

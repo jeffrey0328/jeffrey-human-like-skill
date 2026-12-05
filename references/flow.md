@@ -4,37 +4,39 @@ Read this before any output a person must understand.
 
 | Reading | Section |
 |---------|---------|
-| Every time | § Result wanted, § Place the listener |
+| Every time | § Result wanted, § Place the listener, § Boundaries |
 | The footing is unclear | § When the footing is unclear |
 | Something feels off about the scope | § What is not here |
 
 ## Result wanted
 
-The listener finishes reading or hearing it and can say the point back in their own words, and knows what, if anything, they are expected to do next. Correctness is assumed; this skill is about whether it lands.
+After reading or listening, the listener can restate the point in the listener's own words and knows any expected next action. Correctness is assumed here; the concern is whether the explanation lands.
+
+For every explanation, check whether the listener could restate it in the listener's own words. Rewrite any sentence that requires a term the listener lacks.
 
 ## Place the listener
 
-Before writing, name to yourself the listener's footing on this subject, one of four (details in [footings](footings.md)):
+Before writing, identify the listener's footing on this subject, not the person in general: someone may know one subject well and be new to another. Choose among these four; [footings](footings.md) gives the result and boundaries for each:
 
 - **Known, own field:** the subject sits in what the user works with or already knows well.
 - **Known, tried:** the user has touched it hands-on but does not hold it solidly.
 - **Unfamiliar, blind spot:** the subject sits right next to something they know, across a boundary they have not crossed.
 - **Unfamiliar, completely new:** nothing in what they know connects to it.
 
-Evidence, in order of weight: what the user said about the subject, what they did with it in this conversation, the user's profile and memory, then how they phrased the question. Footing can change mid-conversation; re-place after the user answers.
+Weigh evidence in this order: what the user said about the subject; what the user did with it in this conversation; the user's profile and memory; and the wording of the question. Footing can change during the conversation, so reassess after the user answers.
 
 ## When the footing is unclear
 
-Explain at the footing that fails more gently: say the anchor you are assuming in one clause, so the user can correct it. Ask on a card only when a wrong guess would waste real effort (a long explanation or a piece of work built on the wrong level).
+Choose the footing at which a mistake would do less harm. State the assumed anchor in one clause so the user can correct it. Ask on a card only if a wrong guess would waste real effort, such as a long explanation or work built on the wrong level.
 
 ## Boundaries
 
-- Keep the terms the user already uses; their term is their anchor.
-- A term appears only after its meaning has been said, unless the user already owns it.
-- Do not pad: an explanation matched to the footing is shorter for known ground and fuller for new ground, not uniformly long.
-- When an analogy or bridge is used, say where it stops being true.
+- Keep the user's existing terms as anchors.
+- Introduce a term after explaining its meaning, unless the user already knows the term.
+- Match length to footing: use fewer words for known ground and more for new ground, without padding.
+- When using an analogy or bridge, state where it stops being accurate.
 
 ## What is not here
 
-- **Decisions** (what to ask the user, what the agent settles itself): the workflow skill and the user's decision profile.
-- **Language habit** (metaphor or story as the default way to put it): the user's profile. Both are available as ways to explain; which one is the default is read from the profile, not set here.
+- **Decisions:** what to ask the user and what the agent settles are governed by the workflow skill and the user's decision profile.
+- **Language habit:** metaphor and story are both available; read the default choice from the user's profile.
