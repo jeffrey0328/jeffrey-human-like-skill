@@ -1,5 +1,15 @@
 # DEVLOG
 
+## 2026-12-05 10:52 +08
+- 改了什么：入口改为按情境指引，证据、职责与边界的具体规则留在流程正文；将逐话题判断及每次自检补入正文，并把既有叫法放到描述末尾。
+- 为何：验收指出入口和流程重复，要求规则只保留一处，同时保留原有判断条件和自检。
+- 涉及：`SKILL.md`、`references/flow.md`、`DEVLOG.md`；两份 README、案例、经验记录及关联记录已核对，功能和引用无需改动。
+
+## 2026-12-05 10:51 +08
+- 改了什么：重新组织入口、讲解流程、四档判断和经验更新的表达，保留原有触发场景、判断依据、边界与待定问题。
+- 为何：用户要求依照技能内容规范重写表达与组织，并逐项保留原义。
+- 涉及：`SKILL.md`、`references/flow.md`、`references/footings.md`、`references/update-loop.md`；两份 README、案例、经验记录、类型及关联记录已核对，内容和引用无需改动。
+
 ## 2026-12-03 16:45 +08
 - 改了什么：update-loop 去重：记录布局、蒸馏、steps-before-content、三行简报、重复失败才加案例这些通用机制原本逐步复述检查技能 skill-authoring 的内容，现改为指向 skill-authoring § Experience records + § Skill kind（唯一家），只留本域观察点（footing）、记录文件（pitfalls/tendencies）、晋升目标（flow/footings）与案例入口。
 - 为何：用户 2026-12-03 下令跨家去重，同类内容只住一个家。
